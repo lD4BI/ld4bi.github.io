@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>زياد القحطاني</title>
+
+<style>
+    body {
+        background: linear-gradient(120deg, #1c1c3b, #dae0e9);
+        min-height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        font-size: 1.3em;
+    }
+
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.8s ease-in-out;
+        margin-bottom: 20px;
+    }
+
+    .fade-in.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .button {
+        background-color: #9397d3;
+        color: white;
+        padding: 15px 35px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: transform 0.3s, background-color 0.3s;
+        margin: 5px 0;
+        font-size: 1.2em;
+    }
+
+    .button:hover {
+        background-color: #3d406d;
+        transform: scale(1.1);
+    }
+
+    h2, p, a, form {
+        margin-bottom: 20px;
+    }
+
+    a {
+        color: #1e90ff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    .accordion {
+        width: 100%;
+        max-width: 600px;
+        text-align: right;
+        margin-bottom: 20px;
+    }
+
+    .accordion-item {
+        background-color: #f0f0f0;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .accordion-header {
+        padding: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        background-color: #9397d3;
+        color: white;
+        transition: background-color 0.3s;
+    }
+
+    .accordion-header:hover {
+        background-color: #3d406d;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        padding: 0 15px;
+        background-color: #e6e8f5;
+        overflow: hidden;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .accordion-content p {
+        margin: 10px 0;
+        text-align: right;
+    }
+
+    form fieldset {
+        border: 2px solid #3d406d;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 0.9em;
+    }
+
+    ::placeholder {
+        color: #6b6ea0;
+        opacity: 1;
+    }
+
+    input[type="submit"] {
+        background-color: #9397d3;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 1em;
+        padding: 10px 20px;
+        border-radius: 5px;
+        transition: background-color 0.3s, transform 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #3d406d;
+        transform: scale(1.05);
+    }
+
+    /* لتنسيق radio buttons مع النص */
+    label input[type="radio"] {
+        margin-left: 5px;
+    }
+</style>
+</head>
+<body>
+
+<div class="fade-in">✨ مرحبًا بك في موقعي ✨</div>
+
+<button class="button">الأسم: زياد محمد القحطاني</button>
+<button class="button">الرقم التسلسلي: 11</button>
+<button class="button">شعبة: 10</button>
+
+<h2>ازهرت وانورت ياستاذ</h2>
+<p>في موقعي سوف نستعرض بعض من المواد وسيتم شرح بعضا منها بشكل مبسط</p>
+
+<div class="accordion">
+
+    <div class="accordion-item">
+        <div class="accordion-header">تقنية رقمية</div>
+        <div class="accordion-content">
+            <p>تقنية رقمية هي مجموعة الأدوات والعمليات التي تعتمد على الحواسيب والبرمجيات لمعالجة المعلومات الرقمية. تشمل الحوسبة، البرمجة، والشبكات.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">فيزياء</div>
+        <div class="accordion-content">
+            <p>الفيزياء هي العلم الذي يدرس المادة والطاقة وقوانين الحركة والقوى والتفاعلات بين الأشياء في الكون، بدءًا من الذرات إلى النجوم والمجرات.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">تفسير</div>
+        <div class="accordion-content">
+            <p>التفسير هو علم فهم معاني القرآن الكريم، وبيان أسباب نزوله وأحكامه، وشرح معاني الآيات للناس بطريقة سهلة وواضحة.</p>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <div class="accordion-header">كيمياء</div>
+        <div class="accordion-content">
+            <p>الكيمياء هي العلم الذي يدرس تركيب المواد وخواصها والتغيرات التي تطرأ عليها، وكيفية تفاعل العناصر والمركبات الكيميائية.</p>
+        </div>
+    </div>
+
+</div>
+
+<a href="https://www.google.com" target="_blank">جرب تدخل</a>
+
+<form action="https://api.web3forms.com/submit" method="POST">
+    <fieldset>
+        <legend>دخل بياناتك يوحش</legend>
+
+        <input type="hidden" name="access_key" value="0d4365d9-9cb5-492a-84fe-928e28ff16d3">
+
+        <label>ادخل اسمك</label><br>
+        <input type="text" name="name" placeholder="اكتب اسمك"><br>
+
+        <label>ادخل البريد الالكتروني</label><br>
+        <input type="email" name="email" placeholder="اكتب بريدك الالكتروني"><br>
+
+        <label>الرسالة</label><br>
+        <textarea name="message" placeholder="اكتب رسالتك"></textarea><br>
+
+        <label>النوع:</label><br>
+        <label><input type="radio" name="gender" value="ذكر"> ذكر</label><br>
+        <label><input type="radio" name="gender" value="أنثى"> انثى</label><br>
+
+        <input type="submit" value="ارسال">
+    </fieldset>
+</form>
+
+
+<script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.1 };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('show');
+            observer.unobserve(entry.target);
+        });
+    }, appearOptions);
+
+    faders.forEach(fader => appearOnScroll.observe(fader));
+
+    // Accordion
+    const headers = document.querySelectorAll('.accordion-header');
+    headers.forEach(header => {
+        header.addEventListener('click', () => {
+            const openItem = document.querySelector('.accordion-content.open');
+            const content = header.nextElementSibling;
+            if (openItem && openItem !== content) {
+                openItem.style.maxHeight = null;
+                openItem.style.padding = "0 15px";
+                openItem.classList.remove('open');
+            }
+            if (content.classList.contains('open')) {
+                content.style.maxHeight = null;
+                content.style.padding = "0 15px";
+                content.classList.remove('open');
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                content.style.padding = "15px";
+                content.classList.add('open');
+            }
+        });
+    });
+</script>
+</body>
+</html>
